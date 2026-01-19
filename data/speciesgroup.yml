@@ -1,0 +1,37 @@
+..generic:
+  git2rdata: 0.5.0
+  optimize: no
+  NA string: NA
+  sorting:
+  - external_code
+  - language
+  hash: 2e611ca13fc455ef370e0fe6cdd47d41ec89d5c6
+  data_hash: c19f692a7c807f1eb8caa433c0cd4a25016a7be3
+external_code:
+  class: factor
+  labels:
+  - WI-alles
+  - WI-eend
+  - WI-gans
+  - WI-steltloper
+  index:
+  - 1
+  - 5
+  - 6
+  - 7
+  ordered: no
+language:
+  class: factor
+  labels:
+  - English
+  - French
+  - German
+  - Nederlands
+  index:
+  - 1
+  - 2
+  - 3
+  - 4
+  ordered: no
+name:
+  class: character

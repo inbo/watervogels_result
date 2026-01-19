@@ -6,8 +6,8 @@
   - analysis
   - winter
   - month
-  hash: 13203eed0e8bd3f8bdf46fe877cd4487be512d64
-  data_hash: 907cdc0453bc5d7317cffecf18bf21f29d9c72a1
+  hash: 5c23fc1cd7695e81de4156c773a3c4d77af39a92
+  data_hash: fec6738157f6f7ec047f76b7d9d32bd8dd8560b8
   name: imputed_total_month
   title: Imputed total results per month
 winter:
@@ -17,7 +17,7 @@ month:
   class: factor
   labels:
   - January
-  - Februari
+  - February
   - March
   - October
   - November

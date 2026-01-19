@@ -1,18 +1,16 @@
 ..generic:
-  git2rdata: 0.5.0
+  git2rdata: 0.5.1
   optimize: no
   NA string: NA
-  sorting:
-  - analysis
-  - parent
-  hash: a96efa23ff44356e5b410227433ad0499e6768dd
-  data_hash: ce89a0b87d816fba7092dd190d9cfd2026b53890
   name: relation
   title: Relation between analyses
   description: List the analyses and their parent analyses.
+  sorting:
+  - analysis
+  - parent
+  hash: 8e51f7b14f47545332d6c01f4ea2c6744a5d6743
+  data_hash: 5e98053c529c8fca7d6ab2d7d95b6d982ee7b7e5
 analysis:
   class: character
-  description: The unique identifier of the analysis.
 parent:
   class: character
-  description: The parent analysis.

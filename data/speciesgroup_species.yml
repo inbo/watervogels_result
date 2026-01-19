@@ -1,0 +1,13 @@
+..generic:
+  git2rdata: 0.5.0
+  optimize: no
+  NA string: NA
+  sorting:
+  - speciesgroup
+  - species
+  hash: 904486edc13c8f60adf418dfb9f99096700d63a5
+  data_hash: eba3804fd2158216a1e1b71facd32e46e355735b
+speciesgroup:
+  class: character
+species:
+  class: integer

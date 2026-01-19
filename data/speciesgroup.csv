@@ -1,0 +1,17 @@
+external_code,language,name
+WI-alles,English,"Ducks, Geese and Waders"
+WI-alles,French,"Canards, Oies et Limicoles"
+WI-alles,German,"Enten, Gänse und Watvögel"
+WI-alles,Nederlands,"Eenden, Ganzen en Steltlopers"
+WI-eend,English,Ducks
+WI-eend,French,Canards
+WI-eend,German,Enten
+WI-eend,Nederlands,Eenden
+WI-gans,English,Geese
+WI-gans,French,Oies
+WI-gans,German,Gänse
+WI-gans,Nederlands,Ganzen
+WI-steltloper,English,Waders
+WI-steltloper,French,Limicoles
+WI-steltloper,German,Watvögel
+WI-steltloper,Nederlands,Steltlopers
